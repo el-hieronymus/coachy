@@ -22,3 +22,17 @@
 .Service-section p {
   color: #555;
 }
+
+.Page-footer {
+  margin: 2rem auto;
+  max-width: 800px;
+  padding: 1rem;
+}
+
+.Back-to-top {
+  align-items: center;
+  color: #333;
+  display: inline-flex;
+  min-height: 44px;
+  padding: 0 0.75rem;
+}
