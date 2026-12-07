@@ -14,7 +14,7 @@ function App() {
   }, []);
 
   return (
-    <div className="App">
+    <div className="App" id="top">
       <header className="App-header">
         <h1>Coachy Services</h1>
       </header>
@@ -24,6 +24,9 @@ function App() {
           <p>{sec.body}</p>
         </section>
       ))}
+      <footer className="Page-footer">
+        <a className="Back-to-top" href="#top">Nach oben</a>
+      </footer>
     </div>
   );
 }
